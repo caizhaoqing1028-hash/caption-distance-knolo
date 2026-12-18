@@ -1,0 +1,62 @@
+{
+  "knolo-box": {
+    "package": "@knolo/box",
+    "version": "0.1.2",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-rXuWMH9frc/Lqj37xQDV3iV1J+ZXGPmPsDz3yeX2r0zY4v4nszrs0CQwLMou4RErT3XSvfRKnEs2CDhuYY2Q/w=="
+  },
+  "knolo-cli": {
+    "package": "@knolo/cli",
+    "version": "6.2.11",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-H/AR7x5VIq7KqifM6FtOS9bw+SIIXUBZlrUpDc9GorS7Jh7JQXnIDQ7pZLM+LNSNuENyqV9R0haowh37E3K5Zg=="
+  },
+  "knolo-core": {
+    "package": "@knolo/core",
+    "version": "6.2.4",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-kj89BtO6v1EuiFUVV2JvrrTCfZbE8u+XyN++VzgPZX1ncaDUXx3TBdrPdSY/4DXtuAxRJpmbjI33qgMk64epqQ=="
+  },
+  "knolo-exchange": {
+    "package": "@knolo/exchange",
+    "version": "0.1.1",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-9/0/YNKN/W21bfrUDDTERFsa/gI6+tXsQ/jsC0Hyv9ad2wFhkzsok6WjOq9KLjRGH5eYiT92oiBM4HNS87y99w=="
+  },
+  "knolo-mcp": {
+    "package": "@knolo/mcp",
+    "version": "0.2.4",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-TIaNX8tG+zkIOhJ73ZNFxShjaznim8jvxcMS+bW1TTwkoCskp4esGbFg2sUSDchSlBuTUjK0bYEXQ86abQZ4gQ=="
+  },
+  "knolo-tools": {
+    "package": "@knolo/tools",
+    "version": "0.2.2",
+    "repository": "git+https://github.com/HiveForensics-AI/knolo-core.git",
+    "integrity": "sha512-zRbVi62xHOBdeqwmEOPMVtbRmbuorGTyx3GNHTEnw43H1jhlyAUJV245EOQoZlOmbHYy6Brv30L/ubBWpcTu9g=="
+  },
+  "modelcontextprotocol-core": {
+    "package": "@modelcontextprotocol/core",
+    "version": "2.3.1",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "integrity": "sha512-laVmIhPGpWi7rG9q+0UigblRN0Hws/Yjlb6qLFtVqryXVLkc4h+yN8z731POD2LnAGQlFe7/tXhUm7Bi0YB91g=="
+  },
+  "modelcontextprotocol-server": {
+    "package": "@modelcontextprotocol/server",
+    "version": "2.3.1",
+    "repository": "git+https://github.com/modelcontextprotocol/typescript-sdk.git",
+    "integrity": "sha512-e59MfWuSssj6DoQ96JCTqdW1AXT5/XtnTl0WWd6MU1Ka434fFUGGosCLJbGNySDhHGvxQWoRWK137FXYFkYNWw=="
+  },
+  "typescript": {
+    "package": "typescript",
+    "version": "5.9.3",
+    "repository": "git+https://github.com/microsoft/TypeScript.git",
+    "integrity": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw=="
+  },
+  "zod": {
+    "package": "zod",
+    "version": "4.2.0",
+    "repository": "git+https://github.com/colinhacks/zod.git",
+    "integrity": "sha512-Bd5fw9wlIhtqCCxotZgdTOMwGm1a0u75wARVEY9HMs1X17trvA/lMi4+MGK5EUfYkXVTbX8UDiDKW4OgzHVUZw=="
+  }
+}
